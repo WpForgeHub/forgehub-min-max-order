@@ -26,6 +26,14 @@ Protect store margins and lift Average Order Value (AOV) with HPOS-compatible Wo
 | Dynamic Cart & Checkout Progress Banner calculating exact missing amount | — | Yes |
 | Priority Support | — | Yes |
 
+---
+
+## 📸 Admin Preview
+
+<p align="center">
+  <img src="assets/screenshot-1.png" alt="ForgeHub Minimum/Maximum Order Rules WordPress Admin Settings" width="100%" />
+</p>
+
 ## Installation
 
 1. Download the latest `forgehub-min-max-order-free.zip` from [GitHub Releases](https://github.com/WpForgeHub/forgehub-min-max-order/releases).
@@ -36,3 +44,11 @@ Protect store margins and lift Average Order Value (AOV) with HPOS-compatible Wo
 
 - Product Page & Pro: https://wpforgehub.com/product/min-max-order/
 - Support: support@wpforgehub.com
+
+---
+
+## 🔗 Links & Resources
+
+- **Plugin Page:** [https://wpforgehub.com/product/min-max-order/](https://wpforgehub.com/product/min-max-order/)
+- **Documentation & Help:** [wpforgehub.com/docs](https://wpforgehub.com/docs/)
+- **More Free WordPress Plugins:** [wpforgehub.com](https://wpforgehub.com/#products)
