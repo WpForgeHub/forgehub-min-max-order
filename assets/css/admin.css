@@ -1,0 +1,121 @@
+.wpfh-mmo-wrap {
+	max-width: 980px;
+}
+
+.wpfh-mmo-header {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 16px;
+	margin: 16px 0 20px;
+	padding: 20px 24px;
+	background: #ffffff;
+	border: 1px solid #cbd5e1;
+	border-radius: 8px;
+}
+
+.wpfh-mmo-header h1 {
+	margin: 0 0 6px;
+	padding: 0;
+	font-size: 22px;
+	font-weight: 700;
+	color: #0f172a;
+}
+
+.wpfh-mmo-subtitle {
+	margin: 0;
+	color: #334155;
+	font-size: 13px;
+	line-height: 1.5;
+}
+
+.wpfh-mmo-badge {
+	display: inline-block;
+	padding: 5px 12px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.wpfh-mmo-badge.is-free {
+	background: #e2e8f0;
+	color: #1e293b;
+}
+
+.wpfh-mmo-badge.is-pro {
+	background: #dcfce7;
+	color: #166534;
+}
+
+.wpfh-mmo-card {
+	background: #ffffff;
+	border: 1px solid #cbd5e1;
+	border-radius: 8px;
+	padding: 20px 24px;
+	margin-bottom: 18px;
+}
+
+.wpfh-mmo-card h2 {
+	margin: 0 0 12px;
+	font-size: 16px;
+	font-weight: 700;
+	color: #0f172a;
+}
+
+.wpfh-mmo-pro-card {
+	border-left: 4px solid #ea580c;
+}
+
+.wpfh-mmo-rules-list {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	margin: 12px 0;
+}
+
+.wpfh-mmo-rule-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px;
+	padding: 10px 12px;
+	background: #f8fafc;
+	border: 1px solid #e2e8f0;
+	border-radius: 6px;
+}
+
+.wpfh-mmo-rule-row select {
+	min-width: 210px;
+}
+
+.wpfh-mmo-rule-row label {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	font-size: 12px;
+	font-weight: 600;
+	color: #1e293b;
+}
+
+.wpfh-mmo-footer {
+	margin-top: 18px;
+	padding-top: 14px;
+	border-top: 1px solid #cbd5e1;
+	color: #475569;
+	font-size: 13px;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+}
+
+.wpfh-mmo-footer a {
+	color: #0369a1;
+	text-decoration: none;
+	font-weight: 500;
+}
+
+.wpfh-mmo-footer a:hover {
+	text-decoration: underline;
+}
